@@ -10,3 +10,10 @@ __pycache__/
 *.py[cod]
 *.sqlite3
 data/
+
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+data/
